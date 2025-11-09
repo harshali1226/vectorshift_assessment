@@ -1,0 +1,7 @@
+{
+  "uid": "settings-hubspot_project",
+  "type": "settings",
+  "config": {
+    "entrypoint": "/app/settings/SettingsPage.tsx"
+  }
+}
